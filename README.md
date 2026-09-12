@@ -1,13 +1,48 @@
 # Hi there 👋, I'm Karthik A!
 
-I'm a passionate and dedicated backend developer with expertise in Node.js, Express, MongoDB, and PostgreSQL. I love building efficient and scalable web applications, 
-and I'm always eager to learn new technologies and improve my skills.
+I'm a passionate Backend Software Engineer with nearly 4 years of experience building scalable, secure, and production-grade backend services using Node.js, TypeScript, NestJS, and Express.js. I have experience developing RESTful APIs and microservices, designing database solutions with MongoDB and PostgreSQL, and working with AWS-based infrastructure.
+
+I've worked on Healthcare and FinTech platforms, building authentication and identity workflows, payment integrations, third-party API integrations, and secure data-processing workflows. I'm also expanding my expertise in Generative AI and RAG through hands-on technical POCs involving document chunking, embeddings, vector search, and LLM-based response generation.
+
+I'm always interested in solving challenging backend problems, learning new technologies, and building reliable and scalable systems.
 
 ## 🛠️ Skills
 
-- **Backend:** Node.js, Express
-- **Databases:** MongoDB, PostgreSQL
-- **Other:** HTML, CSS, JavaScript, Bootstrap
+### Backend
+- Node.js, TypeScript, NestJS, Express.js
+- REST APIs, Microservices
+- API Integration, SOAP-to-JSON
+
+### Databases
+- MongoDB, PostgreSQL
+- Mongoose, Knex.js, Sequelize
+
+### Cloud, Security & Authentication
+- AWS
+- AWS Cognito, AWS KMS
+- OAuth 2.0, JWT, Singpass, MyInfo, Google OAuth
+- AES-256-GCM, RSA-OAEP, HKDF
+- Field-Level Encryption
+
+### Payments & Integrations
+- Stripe, Airwallex
+- Modern Treasury, Plaid
+- Dropbox APIs
+
+### AI / GenAI
+- RAG (Retrieval-Augmented Generation)
+- Embeddings
+- Vector Search
+- LLM Integration
+- Ollama
+- MongoDB Atlas Vector Search
+
+### Testing & Tools
+- Jest, Postman
+- Swagger/OpenAPI
+- Docker
+- Git, GitHub, Bitbucket
+- npm, VS Code
 
 ## 🚀 Projects
 
